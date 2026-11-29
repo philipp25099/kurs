@@ -52,7 +52,7 @@ nav a:hover, .footer-items:hover{
   height: calc(100vh - 4rem);
   background-image:
     linear-gradient(0deg, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
-    url("hero.jpg");
+    url("bilder/hero.jpg");
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
@@ -172,7 +172,7 @@ nav a:hover, .footer-items:hover{
   padding: 3rem 0;
    margin: 3rem 0;
   background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.8)),
-    url("info.jpg");
+    url("bilder/info.jpg");
     background-size: cover;
     background-repeat: no-repeat;
 }

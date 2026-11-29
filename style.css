@@ -7,6 +7,7 @@ body {
   font-family: "Inter", sans-serif;
   color: white;
 
+  --bg-color:#303030;
   --primary-color: #ff3030;
   --secondary-color: #ddd;
 }
@@ -19,8 +20,9 @@ nav, footer {
   align-items: center;
   display: flex;
   gap: 1rem;
+  background-color: var(--bg-color);
 }
-nav a {
+nav a ,.footer-items{
   color: white;
   text-decoration: none;
   font-size: 0.8rem;
@@ -30,7 +32,7 @@ nav a {
   text-align: center;
 }
 
-nav a:hover {
+nav a:hover, .footer-items:hover{
   color: var(--primary-color);
   transition: 0.5s;
 }
@@ -81,8 +83,23 @@ nav a:hover {
   transition: 1.2s;
 }
 
+.invertierd{
+background-color:transparent;
+color: var(--primary-color);
+width: max-content;
 
+}
 
+.invertierd:hover{
+
+    background-color: #ff3030;
+    color: white;
+}
+
+.contact .button{
+
+    margin-bottom: 10px;
+}
 
 
 .container {
@@ -189,32 +206,80 @@ display: flex;
 
 
 }
-.kontakt{
+.contact-content{
+display: flex;
+flex-direction: column;
 
-
-      padding: 17rem 0;
-   margin: 3rem 0;
+      padding: 5rem 0;
+     margin: 3rem 0;
+     gap: 2rem;
 
  color: var(--secondary-color);
  
-  width: 15rem;
+
 }
+.contact .header{
+margin: 0;
+
+}
+
+.contact-detail{
+
+    margin-top: 0.5rem;
+}
+
+.contact-actions{
+margin-top: 2rem;
+display: flex;
+flex-direction: column;
+gap: 0.6;
+
+
+}
+
+
 
 
 footer {
   
 
-  
-  color: white;
-  text-align: center;
- padding: -2rem 0 2rem 0;
+  display: flex;
+  flex-direction: column;
+ 
+ justify-content: center;
+ align-items: center;
+ gap: 1rem;
+margin-top: 2rem;
+padding: 2rem 1rem;
+font-size: 0.8rem;
+text-align: center;
+background-color: var(--bg-color);
   
 }
 
+.footer-links{
+display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+}
+
 @media only screen and (min-width: 600px) {
-  nav {
+  nav, .footer-links {
     gap: 2rem;
     font-size: 1.2rem;
+  }
+  footer{
+
+    margin-top: 4rem;
+    padding: 4rem 0;
+    gap: 3rem;
+    
+  }
+
+  .footer-links{
+
+    flex-direction: row;
   }
 
   .hero-text {
@@ -226,13 +291,26 @@ footer {
     font-size: 1.5rem;
   }
 
-  .button {
-    padding: 1.5rem 3rem;
+  .button, .invertierd {
+    padding: 1.2rem 2.5rem;
   }
   .uber-uns-text {
     font-size: 1.2rem;
     line-height: 1.8rem;
   }
+.contact-content{
+flex-direction: row;
+align-items: center;
+justify-content: space-between;
+
+}
+
+.contact-img{
+
+
+    width: 60%;
+}
+
 }
 
 @media only screen and (min-width: 1000px) {
@@ -244,9 +322,14 @@ footer {
 }
 
 
-  nav {
+  nav, .footer-links{
     gap: 5rem;
     font-size: 1.5rem;
+  }
+
+  footer{
+
+    margin-top: 6rem;
   }
 
   .hero-text {
@@ -258,8 +341,8 @@ footer {
     font-size: 2rem;
   }
 
-  .button {
-    padding: 2rem 4rem;
+  .button .invertierd{
+    padding: 2rem 3rem;
   }
   .uber-uns-title {
     font-size: 2rem;
@@ -273,13 +356,36 @@ footer {
 }
 
 .info-wrapper{
-margin: 6em auto;
+margin: 7em auto;
 padding: 8rem 0;
 }
 
 .hours{
     margin-top: 2rem;
 
+}
+
+.contact .header{
+
+margin-bottom: 2rem;
+}
+
+.contact .detail{
+
+margin-top: 1rem;
+font-size: 1.2rem;
+
+}
+.contact-actions{
+
+    flex-direction: row;
+    gap: 2rem;
+
+}
+
+.contact-img{
+
+    width: 50%;
 }
 
 

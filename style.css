@@ -12,6 +12,8 @@ body {
   --secondary-color: #ddd;
 }
 
+/* Navigation und fusszeile */
+
 nav, footer {
   
   height: 4rem;
@@ -36,6 +38,10 @@ nav a:hover, .footer-items:hover{
   color: var(--primary-color);
   transition: 0.5s;
 }
+
+/* Navigation und fusszeile  ende*/
+
+/* hero bereich */
 
 .hero {
   display: flex;
@@ -66,6 +72,10 @@ nav a:hover, .footer-items:hover{
 .hero-button {
   margin-top: 4rem;
 }
+
+/* hero bereich ende*/
+
+
 .button {
   background-color: var(--primary-color);
   color: white;
@@ -83,29 +93,15 @@ nav a:hover, .footer-items:hover{
   transition: 1.2s;
 }
 
-.invertierd{
-background-color:transparent;
-color: var(--primary-color);
-width: max-content;
 
-}
-
-.invertierd:hover{
-
-    background-color: #ff3030;
-    color: white;
-}
-
-.contact .button{
-
-    margin-bottom: 10px;
-}
 
 
 .container {
   max-width: 85%;
   margin: 0 auto;
 }
+
+/* Über uns bereich */
 
 .uber-uns {
   display: flex;
@@ -119,14 +115,6 @@ width: max-content;
   display: grid;
   gap: 2rem;
   
-}
-
-.header{
-  margin-bottom: 1rem;
-  text-transform: uppercase;
-  letter-spacing: 0.1rem;
-  border-bottom: 2px solid var(--primary-color);
-  width: max-content;
 }
 
 .subtext{
@@ -162,10 +150,23 @@ width: max-content;
     gap: 1rem;
     flex-direction: column;
     width: 100%;
+}
+/* Über uns bereich ende */
 
+
+
+/* Überschrift */
+.header{
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+  border-bottom: 2px solid var(--primary-color);
+  width: max-content;
 }
 
 
+
+/* Öffnungszeiten bereich */
 .info-wrapper{
 
   padding: 3rem 0;
@@ -174,10 +175,6 @@ width: max-content;
     url("info.jpg");
     background-size: cover;
     background-repeat: no-repeat;
-    
-   
-    
-   
 }
 
 
@@ -202,10 +199,12 @@ display: flex;
  color: var(--secondary-color);
   justify-content:space-between;
   width: 15rem;
-
-
-
 }
+/* Öffnungszeiten bereich ende*/
+
+
+/* Kontakt bereich */
+
 .contact-content{
 display: flex;
 flex-direction: column;
@@ -233,19 +232,37 @@ margin-top: 2rem;
 display: flex;
 flex-direction: column;
 gap: 0.6;
+}
 
+.invertierd{
+background-color:transparent;
+color: var(--primary-color);
+width: max-content;
 
+}
+
+.invertierd:hover{
+
+    background-color: #ff3030;
+    color: white;
 }
 
 
 
+.contact .button{
 
+    margin-bottom: 10px;
+}
+
+/* Kontakt bereich ende */
+
+
+/* fusszeile bereich */
 footer {
   
 
   display: flex;
   flex-direction: column;
- 
  justify-content: center;
  align-items: center;
  gap: 1rem;
@@ -263,6 +280,9 @@ display: flex;
     justify-content: center;
     gap: 1rem;
 }
+/* fusszeile bereich ende*/
+
+
 
 @media only screen and (min-width: 600px) {
   nav, .footer-links {
@@ -356,7 +376,7 @@ justify-content: space-between;
 }
 
 .info-wrapper{
-margin: 7em auto;
+margin: 7em 0;
 padding: 8rem 0;
 }
 

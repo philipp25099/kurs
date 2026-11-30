@@ -17,6 +17,8 @@
 
     <script type="text/javascript">
       var count = 0;
+      const minCount = -1;
+      const maxCount = 3;
       function minus() {
         count--;
         anzeige();
@@ -31,15 +33,15 @@
         var element = document.getElementById("count");
         element.innerHTML = count;
 
-        if (count < -1) {
+        if (count < minCount) {
           alert("zahl ist " + count);
-        } else if (count === 1) {
+        } else if (count === minCount) {
           alert("zahl ist " + count);
-        } else if (count > -1 && count < 3) {
+        } else if (count > minCount && count < maxCount) {
           alert("zahl ist " + count);
-        } else if (count === 3) {
+        } else if (count === maxCount) {
           alert("zahl ist " + count);
-        } else if (count > 3) {
+        } else if (count > maxCount) {
           alert("zahl ist " + count);
         }
       }

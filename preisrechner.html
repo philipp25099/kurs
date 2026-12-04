@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      :root {
+        background-color: aliceblue;
+      }
+
+      .container {
+        display: flex;
+        flex-direction: row;
+        margin: 0 auto;
+        max-width: 900px;
+        background-color: blueviolet;
+        gap: 2rem;
+      }
+
+      .calculator {
+        width: 100%;
+        height: 1000px;
+        background-color: rgb(227, 209, 209);
+      }
+      .order {
+        width: 350px;
+        height: 100px;
+        background-color: rgb(142, 125, 125);
+      }
+
+      .orders-butten-gird {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        gap: 1rem;
+        padding: 20px;
+
+        background-color: rgb(131, 27, 27);
+      }
+
+      .order-butten {
+        height: 70px;
+        border-radius: 15px;
+        background-color: white;
+        display: flex;
+        justify-content: center; /* horizontal */
+        align-items: center; /* vertikal */
+        text-align: center;
+        flex-direction: column;
+      }
+
+      .total {
+        margin-top: 20px;
+        display: flex;
+        justify-content: space-between;
+        font-size: 21px;
+        font-weight: 800;
+        color: white;
+      }
+
+      .orderButtenItem {
+        display: block;
+      }
+      .orderButtenItemPrice {
+        color: blue;
+        font-size: 20px;
+      }
+      .checkout-container {
+        background-color: brown;
+        gap: 1rem;
+        display: flex;
+        justify-content: center;
+      }
+      .checkout-location-container {
+        background-color: rgb(88, 79, 79);
+        gap: 1rem;
+        display: flex;
+        justify-content: center;
+      }
+      .butten {
+        width: 100%;
+        text-align: center;
+      }
+
+      .action {
+        background-color: gray;
+        color: white;
+        padding: 1rem 2rem;
+        border-radius: 5px;
+        font-size: 1rem;
+        border-radius: 50px;
+        border: 2px solid gray;
+      }
+      .action:hover {
+        background: none;
+        transition: 1s;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="calculator">
+        <h1>Preisrechner</h1>
+        <div class="orders-butten-gird">
+          <div class="order-butten">
+            <span class="orderButtenItem">Pizza</span>
+            <span class="orderButtenItemPrice">12 Euro</span>
+          </div>
+          <div class="order-butten">
+            <span class="orderButtenItem">Brezel</span>
+            <span class="orderButtenItemPrice">12 Euro</span>
+          </div>
+          <div class="order-butten">
+            <span class="orderButtenItem">Kuchen</span>
+            <span class="orderButtenItemPrice">12 Euro</span>
+          </div>
+          <div class="order-butten">
+            <span class="orderButtenItem">Brot</span>
+            <span class="orderButtenItemPrice">12 Euro</span>
+          </div>
+          <div class="order-butten">
+            <span class="orderButtenItem">Geschenke</span>
+            <span class="orderButtenItemPrice">12 Euro</span>
+          </div>
+          <div class="order-butten">
+            <span class="orderButtenItem">Kartoffelsalat</span>
+            <span class="orderButtenItemPrice">12 Euro</span>
+          </div>
+          <div class="order-butten">
+            <span class="orderButtenItem">Weihnachts Deko</span>
+            <span class="orderButtenItemPrice">12 Euro</span>
+          </div>
+          <div class="order-butten">
+            <span class="orderButtenItem">Kissen</span>
+            <span class="orderButtenItemPrice">12 Euro</span>
+          </div>
+          <div class="order-butten">
+            <span class="orderButtenItem">Chips</span>
+            <span class="orderButtenItemPrice">12 Euro</span>
+          </div>
+          <div class="order-butten">
+            <span class="orderButtenItem">Currywurst</span>
+            <span class="orderButtenItemPrice">12 Euro</span>
+          </div>
+          <div class="order-butten">
+            <span class="orderButtenItem">Käsespätzle</span>
+            <span class="orderButtenItemPrice">12 Euro</span>
+          </div>
+          <div class="order-butten">
+            <span class="orderButtenItem">Berliner</span>
+            <span class="orderButtenItemPrice">12 Euro</span>
+          </div>
+          <div class="order-butten">
+            <span class="orderButtenItem">Pommes</span>
+            <span class="orderButtenItemPrice">12 Euro</span>
+          </div>
+          <div class="order-butten">
+            <span class="orderButtenItem">Schnitzel</span>
+            <span class="orderButtenItemPrice">12 Euro</span>
+          </div>
+          <div class="order-butten">
+            <span class="orderButtenItem">Bratwurst</span>
+            <span class="orderButtenItemPrice">12 Euro</span>
+          </div>
+          <div class="order-butten">
+            <span class="orderButtenItem">Burger</span>
+            <span class="orderButtenItemPrice">12 Euro</span>
+          </div>
+        </div>
+        <div class="total"><span>Gesamt</span><span>0 euro</span></div>
+        <div class="checkout-container">
+          <div class="butten"><button class="action">zurücksetzen</button></div>
+        </div>
+        <div class="checkout-location-container">
+          <div class="butten"><button class="action">vor ort</button></div>
+          <div class="butten"><button class="action">liefern</button></div>
+        </div>
+      </div>
+      <div class="order">ijij</div>
+    </div>
+  </body>
+</html>

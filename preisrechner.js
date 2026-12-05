@@ -5,10 +5,10 @@ function addItemToOrder(name, price) {
   console.log(total, name, price);
 
   const totalPriceElement = document.getElementById("totalPrice");
-  totalPriceElement.textContent = `${Math.trunc(total * 100) / 100} Euro`;
+  totalPriceElement.textContent = `${Math.trunc(total * 100) / 100}  €`;
 
   const orderitemElement = document.createElement("p");
-  orderitemElement.innerHTML = `<div class='orderItem'><span id='deleteItem' onclick='deleteItem(this)'>&times;</span><span >${name}: </span><span id='Orderprice'>${price} Euro</span></div>`;
+  orderitemElement.innerHTML = `<div class='orderItem'><span id='deleteItem' onclick='deleteItem(this)'>&times;</span><span >${name}: </span><span id='Orderprice'>${price} &euro; </span></div>`;
   document.querySelector(".order").appendChild(orderitemElement);
 }
 function resetOrder() {

@@ -12,7 +12,6 @@
 .container {
   display: flex;
   flex-direction: row;
-
   margin: 0 auto;
   max-width: 1200px;
   background-color: transparent;
@@ -36,7 +35,6 @@
   text-align: center;
   padding: 10px;
   margin-top: 50px;
-
   color: var(--primary-color);
   flex-direction: column;
   display: flex;
@@ -77,8 +75,7 @@
   flex-direction: column;
   cursor: pointer;
   border: 2px solid var(--primary-color);
-  font-size: 18px;
-  font-weight: 200;
+  padding: 5px;
 }
 
 .order-butten:hover {
@@ -102,12 +99,12 @@
   font-size: 20px;
   font-weight: 800;
   color: rgb(0, 0, 0);
-  font-size: 18px;
+  font-size: 15px;
   font-weight: 600;
 }
 .orderButtenItemPrice {
   color: blue;
-  font-size: 18px;
+  font-size: 15px;
   font-weight: 600;
 }
 .checkout-container {
@@ -181,11 +178,11 @@
 
 @media screen and (min-width: 1000px) {
   .orderButtenItem {
-    font-size: 20px;
+    font-size: 18px;
   }
 
   .orderButtenItemPrice {
-    font-size: 22px;
+    font-size: 20px;
     font-weight: 800;
   }
   .action {

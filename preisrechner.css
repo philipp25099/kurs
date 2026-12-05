@@ -50,10 +50,15 @@
   margin: 0 auto;
   margin-bottom: 10px;
   font-size: 18px;
-  font-weight: 500;
+  font-weight: 700;
   margin-bottom: 20px;
   border-bottom: 1px solid var(--primary-color);
   width: 55%;
+}
+#Orderprice {
+  font-size: 20px;
+  font-weight: 800;
+  color: blue;
 }
 
 .orders-butten-gird {

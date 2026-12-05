@@ -8,7 +8,7 @@ function addItemToOrder(name, price) {
   totalPriceElement.textContent = `${Math.trunc(total * 100) / 100} Euro`;
 
   const orderitemElement = document.createElement("p");
-  orderitemElement.innerHTML = `<div class='orderItem'><span >${name}: </span><span>${price} Euro</span></div>`;
+  orderitemElement.innerHTML = `<div class='orderItem'><span >${name}: </span><span id='Orderprice'>${price} Euro</span></div>`;
   document.querySelector(".order").appendChild(orderitemElement);
 }
 function resetOrder() {

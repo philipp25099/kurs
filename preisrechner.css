@@ -132,6 +132,9 @@
   font-weight: 800;
   cursor: pointer;
 }
+#deleteItem:hover {
+  color: darkred;
+}
 
 #reset {
   margin-top: 15px;

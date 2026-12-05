@@ -31,13 +31,15 @@ function checkout() {
 }
 
 function liefern() {
-  if (total > 0) {
+  if (total < 20) {
+    alert("Der Mindestbestellwert für Lieferung beträgt 20 Euro.");
+    zuruecksetzen();
+  } else {
+    addItemToOrder("Lieferung", 5);
     alert(
-      `Vielen Dank für Ihre Bestellung! Gesamtbetrag: ${total} Euro. Ihre Bestellung wird geliefert.`,
+      `Vielen Dank für Ihre Bestellung! Gesamtbetrag: ${Math.trunc(total * 100) / 100} Euro Lieferung wurde aufgegeben.`,
     );
     zuruecksetzen();
-  } else if (total === 0) {
-    alert("Sie haben keine Artikel in Ihrer Bestellung.");
   }
 }
 

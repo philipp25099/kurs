@@ -12,10 +12,12 @@ function addItemToOrder(name, price) {
   document.querySelector(".order").appendChild(orderitemElement);
 }
 function resetOrder() {
-  total = 0;
-  document.getElementById("totalPrice").textContent = `${total} euro`;
-  document.querySelector(".order").innerHTML = `<h1>Bestellung</h1>`;
-  alert("Bestellung wurde zurückgesetzt.");
+  if (total >= 1) {
+    alert("Bestellung wurde zurückgesetzt.");
+    zuruecksetzen();
+  } else if (total === 0) {
+    alert("Sie haben keine Artikel in Ihrer Bestellung.");
+  }
 }
 function checkout() {
   if (total > 0) {
@@ -23,6 +25,8 @@ function checkout() {
       `Vielen Dank für Ihre vor Ort Bestellung! Gesamtbetrag: ${total} Euro`,
     );
     zuruecksetzen();
+  } else if (total === 0) {
+    alert("Sie haben keine Artikel in Ihrer Bestellung.");
   }
 }
 
@@ -32,6 +36,8 @@ function liefern() {
       `Vielen Dank für Ihre Bestellung! Gesamtbetrag: ${total} Euro. Ihre Bestellung wird geliefert.`,
     );
     zuruecksetzen();
+  } else if (total === 0) {
+    alert("Sie haben keine Artikel in Ihrer Bestellung.");
   }
 }
 

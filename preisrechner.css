@@ -73,6 +73,7 @@
   border: 2px solid rgb(193, 196, 199);
   font-size: 18px;
   font-weight: 200;
+  content: "\A";
 }
 
 .order-butten:hover {
@@ -168,4 +169,32 @@
   cursor: pointer;
   background-color: darkgreen;
   transition: 1s;
+}
+.action {
+  text-transform: uppercase;
+}
+
+@media screen and (min-width: 1000px) {
+  .orderButtenItem {
+    font-size: 22px;
+  }
+
+  .orderButtenItemPrice {
+    font-size: 24px;
+    font-weight: 800;
+  }
+  .action {
+    font-weight: bolder;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .orderButtenItem {
+    font-size: 12px;
+  }
+
+  .orderButtenItemPrice {
+    font-size: 16px;
+    font-weight: 600;
+  }
 }

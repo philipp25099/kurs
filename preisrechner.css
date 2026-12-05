@@ -209,6 +209,10 @@
   .orderButtenItem {
     font-size: 12px;
   }
+  .order-butten {
+    height: 45px;
+    width: 70px;
+  }
 
   .orderButtenItemPrice {
     font-size: 16px;

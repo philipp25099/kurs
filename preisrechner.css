@@ -3,8 +3,10 @@
   padding: 0;
 }
 :root {
-  background-color: rgb(193, 196, 199);
+  background-color: var(--primary-color);
   font-family: "Poppins", sans-serif;
+  color: var(--primary-color);
+  --primary-color: rgb(193, 196, 199);
 }
 
 .container {
@@ -33,7 +35,7 @@
   text-align: center;
   padding: 10px;
   margin-top: 50px;
-  color: rgb(193, 196, 199);
+  color: var(--primary-color);
   flex-direction: column;
   display: flex;
   width: 100%;
@@ -45,10 +47,14 @@
 .orderItem {
   display: flex;
   justify-content: space-between;
-  color: rgb(193, 196, 199);
-  width: 70%;
+  color: var(--primary-color);
   margin: 0 auto;
   margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--primary-color);
+  width: 45%;
 }
 
 .orders-butten-gird {
@@ -70,14 +76,13 @@
   text-align: center;
   flex-direction: column;
   cursor: pointer;
-  border: 2px solid rgb(193, 196, 199);
+  border: 2px solid var(--primary-color);
   font-size: 18px;
   font-weight: 200;
-  content: "\A";
 }
 
 .order-butten:hover {
-  background-color: rgb(193, 196, 199);
+  background-color: var(--primary-color);
   transition: 0.5s;
 }
 
@@ -87,7 +92,7 @@
   justify-content: space-between;
   font-size: 21px;
   font-weight: 800;
-  color: rgb(193, 196, 199);
+  color: var(--primary-color);
   margin-left: 30px;
   margin-right: 30px;
 }
@@ -176,11 +181,11 @@
 
 @media screen and (min-width: 1000px) {
   .orderButtenItem {
-    font-size: 22px;
+    font-size: 20px;
   }
 
   .orderButtenItemPrice {
-    font-size: 24px;
+    font-size: 22px;
     font-weight: 800;
   }
   .action {
@@ -200,5 +205,6 @@
   .orders-butten-gird {
     gap: 0.5rem;
     padding: 0px;
+    margin-top: 20px;
   }
 }

@@ -5,10 +5,10 @@ function addItemToOrder(name, price) {
   console.log(total, name, price);
 
   const totalPriceElement = document.getElementById("totalPrice");
-  totalPriceElement.textContent = `${total} euro`;
+  totalPriceElement.textContent = `${total} Euro`;
 
   const orderitemElement = document.createElement("p");
-  orderitemElement.innerHTML = `<div class='orderItem'><span>${name}: </span><span>${price} euro</span></div>`;
+  orderitemElement.innerHTML = `<div class='orderItem'><span >${name}: </span><span>${price} Euro</span></div>`;
   document.querySelector(".order").appendChild(orderitemElement);
 }
 function resetOrder() {

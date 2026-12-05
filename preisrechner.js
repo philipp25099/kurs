@@ -8,7 +8,7 @@ function addItemToOrder(name, price) {
   totalPriceElement.textContent = `${Math.trunc(total * 100) / 100} Euro`;
 
   const orderitemElement = document.createElement("p");
-  orderitemElement.innerHTML = `<div class='orderItem'><span >${name}: </span><span id='Orderprice'>${price} Euro</span></div>`;
+  orderitemElement.innerHTML = `<div class='orderItem'><span id='deleteItem' onclick='deleteItem(this)'>&times;</span><span >${name}: </span><span id='Orderprice'>${price} Euro</span></div>`;
   document.querySelector(".order").appendChild(orderitemElement);
 }
 function resetOrder() {
@@ -47,4 +47,15 @@ function zuruecksetzen() {
   total = 0;
   document.getElementById("totalPrice").textContent = `${total} euro`;
   document.querySelector(".order").innerHTML = `<h1>Bestellung</h1>`;
+}
+
+function deleteItem(element) {
+  const orderItem = element.parentElement;
+  const priceElement = orderItem.querySelector("#Orderprice");
+  const priceText = priceElement.textContent;
+  const price = parseFloat(priceText.replace(" Euro", ""));
+  total -= price;
+  document.getElementById("totalPrice").textContent =
+    `${Math.trunc(total * 100) / 100} Euro`;
+  orderItem.remove();
 }

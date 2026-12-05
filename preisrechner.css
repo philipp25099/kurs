@@ -126,6 +126,13 @@
   text-align: center;
 }
 
+#deleteItem {
+  color: red;
+  font-size: 20px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
 #reset {
   margin-top: 15px;
   margin-bottom: 5px;
@@ -216,5 +223,6 @@
     width: 100%;
     height: 300px;
     margin-bottom: 50px;
+    margin-top: 10px;
   }
 }

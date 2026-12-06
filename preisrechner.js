@@ -5,7 +5,7 @@ function addItemToOrder(name, price) {
   console.log(total, name, price);
 
   const totalPriceElement = document.getElementById("totalPrice");
-  totalPriceElement.textContent = `${Math.trunc(total * 100) / 100}  €`;
+  totalPriceElement.textContent = `${total.toFixed(2)} €`;
 
   const orderitemElement = document.createElement("p");
   orderitemElement.innerHTML = `<div class='orderItem'><span id='deleteItem' onclick='deleteItem(this)'>&times;</span><span >${name}: </span><span id='Orderprice'>${price} &euro; </span></div>`;
@@ -22,7 +22,7 @@ function resetOrder() {
 function checkout() {
   if (total > 0) {
     alert(
-      `Vielen Dank für Ihre vor Ort Bestellung! Gesamtbetrag: ${total} Euro`,
+      `Vielen Dank für Ihre vor Ort Bestellung! Gesamtbetrag: ${total.toFixed(2)}€`,
     );
     zuruecksetzen();
   } else if (total === 0) {
@@ -32,12 +32,12 @@ function checkout() {
 
 function liefern() {
   if (total < 20) {
-    alert("Der Mindestbestellwert für Lieferung beträgt 20 Euro.");
+    alert("Der Mindestbestellwert für Lieferung beträgt 20€.");
     zuruecksetzen();
   } else {
     addItemToOrder("Lieferung", 5);
     alert(
-      `Vielen Dank für Ihre Bestellung! Gesamtbetrag: ${Math.trunc(total * 100) / 100} Euro Lieferung wurde aufgegeben.`,
+      `Vielen Dank für Ihre Bestellung! Gesamtbetrag: ${total.toFixed(2)}€ Lieferung wurde aufgegeben.`,
     );
     zuruecksetzen();
   }

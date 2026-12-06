@@ -53,7 +53,7 @@
   font-weight: 700;
   margin-bottom: 20px;
   border-bottom: 1px solid var(--primary-color);
-  width: 55%;
+  width: 100%;
 }
 #Orderprice {
   font-size: 18px;

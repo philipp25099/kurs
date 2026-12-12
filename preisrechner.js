@@ -7,8 +7,9 @@ function addItemToOrder(name, price) {
   const totalPriceElement = document.getElementById("totalPrice");
   totalPriceElement.textContent = `${total.toFixed(2)} €`;
 
-  const orderitemElement = document.createElement("p");
-  orderitemElement.innerHTML = `<div class='orderItem'><span id='deleteItem' onclick='deleteItem(this)'>&times;</span><span >${name}: </span><span id='Orderprice'>${price} &euro; </span></div>`;
+  const orderitemElement = document.createElement("div");
+  orderitemElement.classList.add("orderItem");
+  orderitemElement.innerHTML = `<span id='deleteItem' onclick='deleteItem(this)'>&times;</span><span >${name}: </span><span id='Orderprice'>${price} &euro; </span>`;
   document.querySelector(".order").appendChild(orderitemElement);
 }
 function resetOrder() {
@@ -33,7 +34,6 @@ function checkout() {
 function liefern() {
   if (total < 20) {
     alert("Der Mindestbestellwert für Lieferung beträgt 20€.");
-    zuruecksetzen();
   } else {
     addItemToOrder("Lieferung", 5);
     alert(
@@ -45,7 +45,7 @@ function liefern() {
 
 function zuruecksetzen() {
   total = 0;
-  document.getElementById("totalPrice").textContent = `${total} euro`;
+  document.getElementById("totalPrice").textContent = `${total} €`;
   document.querySelector(".order").innerHTML = `<h1>Bestellung</h1>`;
 }
 
@@ -53,9 +53,8 @@ function deleteItem(element) {
   const orderItem = element.parentElement;
   const priceElement = orderItem.querySelector("#Orderprice");
   const priceText = priceElement.textContent;
-  const price = parseFloat(priceText.replace(" Euro", ""));
+  const price = parseFloat(priceText.replace(" €", ""));
   total -= price;
-  document.getElementById("totalPrice").textContent =
-    `${Math.trunc(total * 100) / 100} Euro`;
+  document.getElementById("totalPrice").textContent = `${total.toFixed(2)} €`;
   orderItem.remove();
 }

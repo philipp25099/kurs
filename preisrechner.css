@@ -7,6 +7,7 @@
   font-family: "Poppins", sans-serif;
   color: var(--primary-color);
   --primary-color: rgb(193, 196, 199);
+  --secondary-color: rgb(255, 255, 255);
 }
 
 .container {
@@ -14,28 +15,25 @@
   flex-direction: row;
   margin: 0 auto;
   max-width: 1200px;
-  background-color: transparent;
+  margin-top: 3rem;
   gap: 1rem;
 }
 
 .calculator {
   width: 100%;
-  background-color: rgb(255, 255, 255);
+  background-color: var(--secondary-color);
   border-radius: 15px;
   text-align: center;
   padding: 10px;
-  margin-top: 50px;
 }
 .order {
   width: 550px;
   height: 700px;
-  background-color: rgb(255, 255, 255);
-  overflow-y: auto;
+  background-color: var(--secondary-color);
+  overflow-y: scroll;
   border-radius: 15px;
   text-align: center;
   padding: 10px;
-  margin-top: 50px;
-  color: var(--primary-color);
   flex-direction: column;
   display: flex;
 }
@@ -46,8 +44,6 @@
 .orderItem {
   display: flex;
   justify-content: space-between;
-  color: var(--primary-color);
-  margin: 0 auto;
   margin-bottom: 10px;
   font-size: 18px;
   font-weight: 700;
@@ -66,7 +62,7 @@
   grid-template-columns: 1fr 1fr 1fr 1fr;
   gap: 1rem;
   padding: 20px;
-  background-color: rgb(255, 255, 255);
+  background-color: var(--secondary-color);
 }
 
 .order-butten {
@@ -94,16 +90,15 @@
   justify-content: space-between;
   font-size: 21px;
   font-weight: 800;
-  color: var(--primary-color);
-  margin-left: 30px;
-  margin-right: 30px;
+  margin-left: 0.5rem;
+  margin-right: 0.5rem;
 }
 
 .orderButtenItem {
   display: block;
   font-size: 20px;
   font-weight: 800;
-  color: rgb(0, 0, 0);
+  color: rgb(60, 60, 60);
   font-size: 15px;
   font-weight: 600;
 }
@@ -137,38 +132,29 @@
 }
 
 #reset {
-  margin-top: 15px;
+  margin-top: 5rem;
   margin-bottom: 5px;
   background-color: red;
-  color: white;
-  padding: 1rem 2rem;
-  border-radius: 5px;
-  font-size: 0.8rem;
-  border-radius: 50px;
   border: 2px solid red;
-  width: 95%;
 }
 #delivery {
   margin-bottom: 15px;
   background-color: blue;
-  color: white;
-  padding: 1rem 2rem;
-  border-radius: 5px;
-  font-size: 0.8rem;
-  border-radius: 50px;
   border: 2px solid blue;
-  width: 90%;
 }
 #pickup {
   margin-bottom: 15px;
   background-color: green;
+  border: 2px solid green;
+}
+.action {
+  text-transform: uppercase;
   color: white;
   padding: 1rem 2rem;
   border-radius: 5px;
   font-size: 0.8rem;
   border-radius: 50px;
-  border: 2px solid green;
-  width: 90%;
+  width: 100%;
 }
 
 #reset:hover {
@@ -186,9 +172,6 @@
   cursor: pointer;
   background-color: darkgreen;
   transition: 1s;
-}
-.action {
-  text-transform: uppercase;
 }
 
 @media screen and (min-width: 1000px) {

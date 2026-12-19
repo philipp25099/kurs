@@ -42,6 +42,7 @@
         const firstNameP = document.createElement("p");
         const lastNameP = document.createElement("p");
         const ageP = document.createElement("p");
+        ageP.idl;
 
         const firstNametext = document.createTextNode(randomfirstname);
         const lastNametext = document.createTextNode(randomlastname);
@@ -60,9 +61,7 @@
         document.getElementById("wrapper").appendChild(studentdiv);
       }
     </script>
-
-    <div id="wrapper" class="card">
-      <button onclick="erstellen()">ADD</button>
-    </div>
+    <button onclick="erstellen()">ADD</button>
+    <div id="wrapper" class="card"></div>
   </body>
 </html>

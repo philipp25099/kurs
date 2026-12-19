@@ -6,12 +6,23 @@ body {
   background-color: #1a1a1a;
   font-family: "Inter", sans-serif;
   color: white;
+ 
+ 
+
 
   --bg-color:#303030;
   --primary-color: #ff3030;
   --secondary-color: #ddd;
 }
 
+html{
+   scroll-behavior: smooth;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior:auto;
+  }
+}
 /* Navigation und fusszeile */
 
 nav, footer {
